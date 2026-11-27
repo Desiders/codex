@@ -43,7 +43,7 @@ pub fn create_update_plan_tool() -> ToolSpec {
         name: "update_plan".to_string(),
         description: r#"Updates the task plan.
 Provide an optional explanation and a list of plan items, each with a step and status.
-At most one step can be in_progress at a time.
+Mark each step in_progress as work starts. Multiple independent steps can be in_progress when work runs in parallel, including work by subagents.
 "#
         .to_string(),
         strict: false,

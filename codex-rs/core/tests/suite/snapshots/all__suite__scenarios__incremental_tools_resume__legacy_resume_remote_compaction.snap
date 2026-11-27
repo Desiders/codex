@@ -84,8 +84,8 @@ Settings: same as window 1
 -- request 6 (turn) --
 10:message/developer:
     This is an incremental tools update. Previously declared tools remain available for direct calls unless ...here, its latest definition replaces the earlier one. [hash=bceb65fad1afdf9c]
-11:additional_tools/developer (1; hash=845cf7662dc8512b):
-        - namespace/functions; hash=0c787fbffa4d7ddf
+11:additional_tools/developer (1; hash=b20aba57254a782c):
+        - namespace/functions; hash=c631ff57086aa56c
           - function/update_plan
 12:message/developer:
     The following tools are no longer available. Do not call them:
